@@ -1,4 +1,4 @@
-# Mykeyboard — Production readiness (1.0.24)
+# TASP Keyboard — Production readiness (1.0.24)
 
 ## Build
 - `./gradlew :app:testDebugUnitTest` — unit contracts

@@ -1,9 +1,1 @@
-## Copy to local.properties (gitignored) and fill in paths for your machine.
-## Never commit local.properties.
-
 sdk.dir=/path/to/Android/Sdk
-
-# Optional future keys (leave blank if unused):
-# STITCH_API_KEY=
-# RELAY_URL=
-# PLAY_LICENSE_KEY=
