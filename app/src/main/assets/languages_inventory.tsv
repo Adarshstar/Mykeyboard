@@ -1,0 +1,42 @@
+id	display	dictionary
+arabic	العربية	dictionaries/arabic_words.txt.gz
+bengali	বাংলা	dictionaries/bengali_words.txt.gz
+bulgarian	Bulgarian	dictionaries/bulgarian_words.txt.gz
+catalan	Catalan	dictionaries/catalan_words.txt.gz
+chinese_pinyin	Chinese (Pinyin)	dictionaries/chinese_pinyin_words.txt.gz
+croatian	Hrvatski	dictionaries/croatian_words.txt.gz
+czech	Čeština	dictionaries/czech_words.txt.gz
+danish	Dansk	dictionaries/danish_words.txt.gz
+dutch	Nederlands	dictionaries/dutch_words.txt.gz
+english	English	dictionaries/english_words.txt.gz
+filipino	Filipino	dictionaries/filipino_words.txt.gz
+finnish	Suomi	dictionaries/finnish_words.txt.gz
+french	Français	dictionaries/french_words.txt.gz
+german	Deutsch	dictionaries/german_words.txt.gz
+greek	Greek	dictionaries/greek_words.txt.gz
+gujarati	ગુજરાતી	dictionaries/gujarati_words.txt.gz
+hebrew	Hebrew	dictionaries/hebrew_words.txt.gz
+hindi	हिन्दी	dictionaries/hindi_words.txt.gz
+hungarian	Magyar	dictionaries/hungarian_words.txt.gz
+indonesian	Indonesian	dictionaries/indonesian_words.txt.gz
+italian	Italiano	dictionaries/italian_words.txt.gz
+japanese	Japanese (Romaji)	dictionaries/japanese_words.txt.gz
+korean	Korean (Romaja)	dictionaries/korean_words.txt.gz
+malay	Malay	dictionaries/malay_words.txt.gz
+marathi	मराठी	dictionaries/marathi_words.txt.gz
+norwegian	Norsk bokmål	dictionaries/norwegian_words.txt.gz
+polish	Polski	dictionaries/polish_words.txt.gz
+portuguese	Português	dictionaries/portuguese_words.txt.gz
+punjabi	ਪੰਜਾਬੀ	dictionaries/punjabi_words.txt.gz
+romanian	Română	dictionaries/romanian_words.txt.gz
+serbian	Serbian	dictionaries/serbian_words.txt.gz
+slovak	Slovenčina	dictionaries/slovak_words.txt.gz
+slovenian	Slovenščina	dictionaries/slovenian_words.txt.gz
+spanish	Español	dictionaries/spanish_words.txt.gz
+swahili	Swahili	dictionaries/swahili_words.txt.gz
+swedish	Svenska	dictionaries/swedish_words.txt.gz
+tamil	தமிழ்	dictionaries/tamil_words.txt.gz
+telugu	తెలుగు	dictionaries/telugu_words.txt.gz
+turkish	Türkçe	dictionaries/turkish_words.txt.gz
+ukrainian	Ukrainian	dictionaries/ukrainian_words.txt.gz
+vietnamese	Vietnamese	dictionaries/vietnamese_words.txt.gz

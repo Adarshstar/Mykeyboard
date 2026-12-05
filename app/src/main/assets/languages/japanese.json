@@ -1,0 +1,10 @@
+{
+  "id": "japanese",
+  "displayName": "Japanese (Romaji)",
+  "letterRows": [
+    "qwertyuiop",
+    "asdfghjkl",
+    "zxcvbnm"
+  ],
+  "dictionaryAsset": "dictionaries/japanese_words.txt.gz"
+}

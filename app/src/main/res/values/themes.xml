@@ -1,0 +1,18 @@
+<resources>
+    <!-- TASP premium theme — dark-first, tokens aligned with TaspDesignTokens.kt -->
+    <style name="Theme.Tasp" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">@color/accent</item>
+        <item name="android:colorPrimaryDark">@color/accent_pressed</item>
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:windowBackground">@color/ground</item>
+        <item name="android:colorBackground">@color/ground</item>
+        <item name="android:textColorPrimary">@color/ink</item>
+        <item name="android:textColorSecondary">@color/ink_secondary</item>
+        <item name="android:textColorTertiary">@color/ink_tertiary</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.Tasp.Dark" parent="Theme.Tasp" />
+</resources>

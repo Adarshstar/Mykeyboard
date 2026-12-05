@@ -1,0 +1,20 @@
+{
+  "id": "polish",
+  "displayName": "Polski",
+  "letterRows": [
+    "qwertyuiop",
+    "asdfghjkl",
+    "zxcvbnm"
+  ],
+  "dictionaryAsset": "dictionaries/polish_words.txt.gz",
+  "accents": {
+    "e": "ęèéêëėē",
+    "o": "óöôòõœøō",
+    "a": "ąáàâäæãåā",
+    "s": "śßš",
+    "l": "ł",
+    "z": "żźž",
+    "c": "ćçč",
+    "n": "ńñ"
+  }
+}

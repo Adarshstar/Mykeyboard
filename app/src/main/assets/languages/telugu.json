@@ -1,0 +1,15 @@
+{
+  "id": "telugu",
+  "displayName": "తెలుగు",
+  "letterRows": [
+    "ౌైాీూబహగదజ",
+    "ోే్ిుపరకత",
+    "ెంమనవలస"
+  ],
+  "shiftedLetterRows": [
+    "ఔఐఆఈఊభఙఘధఝ",
+    "ఓఏఅఇఉఫఱఖథ",
+    "ఎఁణనవళశ"
+  ],
+  "dictionaryAsset": "dictionaries/telugu_words.txt.gz"
+}

@@ -1,0 +1,45 @@
+# Gradle
+.gradle/
+build/
+**/build/
+local.properties
+
+# Environment / secrets
+.env
+.env.*
+*.env
+secrets.properties
+
+# Firebase / Google services (if added later)
+google-services.json
+GoogleService-Info.plist
+
+# Android signing — never commit real keys
+*.jks
+*.keystore
+*.pem
+*.p12
+keystore.properties
+upload-keystore.*
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+
+# OS
+Thumbs.db
+
+# Build outputs & local artifacts
+*.apk
+*.aab
+*.ap_
+artifacts/
+app/release/
+*.log
+
+# Optional machine-local
+*.hprof

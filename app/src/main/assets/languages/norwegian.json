@@ -1,0 +1,11 @@
+{
+  "id": "norwegian",
+  "displayName": "Norsk bokmål",
+  "letterRows": [
+    "qwertyuiop",
+    "asdfghjkl",
+    "zxcvbnm"
+  ],
+  "dictionaryAsset": "dictionaries/norwegian_words.txt.gz",
+  "accents": {}
+}

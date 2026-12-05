@@ -1,0 +1,10 @@
+{
+  "id": "chinese_pinyin",
+  "displayName": "Chinese (Pinyin)",
+  "letterRows": [
+    "qwertyuiop",
+    "asdfghjkl",
+    "zxcvbnm"
+  ],
+  "dictionaryAsset": "dictionaries/chinese_pinyin_words.txt.gz"
+}

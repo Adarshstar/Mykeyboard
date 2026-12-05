@@ -1,0 +1,24 @@
+{
+  "id": "turkish",
+  "displayName": "Türkçe",
+  "letterRows": [
+    "qwertyuiop",
+    "asdfghjkl",
+    "zxcvbnm"
+  ],
+  "dictionaryAsset": "dictionaries/turkish_words.txt.gz",
+  "accents": {
+    "u": "üûùúū",
+    "i": "ıîïìíįī",
+    "o": "öôœòóõøō",
+    "a": "â",
+    "s": "şßśš",
+    "g": "ğ",
+    "c": "çćč"
+  },
+  "shiftedLetterRows": [
+    "QWERTYUİOP",
+    "ASDFGHJKL",
+    "ZXCVBNM"
+  ]
+}

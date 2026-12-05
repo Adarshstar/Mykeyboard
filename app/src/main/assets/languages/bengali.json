@@ -1,0 +1,15 @@
+{
+  "id": "bengali",
+  "displayName": "বাংলা",
+  "letterRows": [
+    "ৌৈাীূবহগদজ",
+    "োে্িুপরকত",
+    "ংমনবলস"
+  ],
+  "shiftedLetterRows": [
+    "ঔঐআঈঊভঙঘধঝ",
+    "ওএঅইউফৎখথ",
+    "ঁণনবলশ"
+  ],
+  "dictionaryAsset": "dictionaries/bengali_words.txt.gz"
+}

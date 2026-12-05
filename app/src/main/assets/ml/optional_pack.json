@@ -1,0 +1,17 @@
+{
+  "phrases": [
+    "Sounds good",
+    "On my way",
+    "I'll check and update you",
+    "Thanks for the update",
+    "Can we revisit this tomorrow"
+  ],
+  "bigrams": {
+    "thank": { "you": 10 },
+    "on": { "my": 8 },
+    "my": { "way": 8 },
+    "sounds": { "good": 8 },
+    "let": { "me": 6 },
+    "see": { "you": 5 }
+  }
+}

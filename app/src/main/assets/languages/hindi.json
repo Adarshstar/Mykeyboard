@@ -1,0 +1,15 @@
+{
+  "id": "hindi",
+  "displayName": "हिन्दी",
+  "letterRows": [
+    "ौैाीूबहगदज",
+    "ोे्िुपरकत",
+    "ॆंमनवलस"
+  ],
+  "shiftedLetterRows": [
+    "औऐआईऊभङघधझ",
+    "ओएअइउफऱखथ",
+    "ऎँणऩऴळश"
+  ],
+  "dictionaryAsset": "dictionaries/hindi_words.txt.gz"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "korean",
+  "displayName": "Korean (Romaja)",
+  "letterRows": [
+    "qwertyuiop",
+    "asdfghjkl",
+    "zxcvbnm"
+  ],
+  "dictionaryAsset": "dictionaries/korean_words.txt.gz"
+}

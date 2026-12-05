@@ -1,0 +1,16 @@
+{
+  "id": "slovenian",
+  "displayName": "Slovenščina",
+  "letterRows": [
+    "qwertyuiop",
+    "asdfghjkl",
+    "zxcvbnm"
+  ],
+  "dictionaryAsset": "dictionaries/slovenian_words.txt.gz",
+  "accents": {
+    "s": "š",
+    "d": "đ",
+    "z": "ž",
+    "c": "čć"
+  }
+}

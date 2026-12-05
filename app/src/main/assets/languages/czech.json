@@ -1,0 +1,25 @@
+{
+  "id": "czech",
+  "displayName": "Čeština",
+  "letterRows": [
+    "qwertzuiop",
+    "asdfghjkl",
+    "yxcvbnm"
+  ],
+  "dictionaryAsset": "dictionaries/czech_words.txt.gz",
+  "accents": {
+    "e": "éěèêëęėē",
+    "r": "ř",
+    "t": "ť",
+    "z": "žźż",
+    "u": "úůûüùū",
+    "i": "íîïìįī",
+    "o": "óöôòõœøō",
+    "a": "áàâäæãåā",
+    "s": "šßś",
+    "d": "ď",
+    "y": "ýÿ",
+    "c": "čçć",
+    "n": "ňñń"
+  }
+}

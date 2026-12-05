@@ -1,0 +1,11 @@
+{
+  "id": "hebrew",
+  "displayName": "Hebrew",
+  "letterRows": [
+    "קראטוןםפ",
+    "שדגכעיחלךף",
+    "זסבהנמצתץ"
+  ],
+  "dictionaryAsset": "dictionaries/hebrew_words.txt.gz",
+  "isRtl": true
+}

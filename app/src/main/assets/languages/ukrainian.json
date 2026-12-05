@@ -1,0 +1,10 @@
+{
+  "id": "ukrainian",
+  "displayName": "Ukrainian",
+  "letterRows": [
+    "йцукенгшщзх",
+    "фівапролджє",
+    "ячсмитьбю"
+  ],
+  "dictionaryAsset": "dictionaries/ukrainian_words.txt.gz"
+}

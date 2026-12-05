@@ -1,0 +1,19 @@
+{
+  "id": "french",
+  "displayName": "Français",
+  "letterRows": [
+    "azertyuiop",
+    "qsdfghjklm",
+    "wxcvbn'"
+  ],
+  "dictionaryAsset": "dictionaries/french_words.txt.gz",
+  "accents": {
+    "a": "àâæáäãåāª",
+    "e": "éèêëęėē",
+    "y": "ÿ",
+    "u": "ùûüúū",
+    "i": "îïìíįī",
+    "o": "ôœöòóõøōº",
+    "c": "çćč"
+  }
+}

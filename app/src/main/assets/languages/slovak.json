@@ -1,0 +1,28 @@
+{
+  "id": "slovak",
+  "displayName": "Slovenčina",
+  "letterRows": [
+    "qwertyuiop",
+    "asdfghjkl",
+    "zxcvbnm"
+  ],
+  "dictionaryAsset": "dictionaries/slovak_words.txt.gz",
+  "accents": {
+    "e": "éěēėèêëę",
+    "r": "ŕřŗ",
+    "t": "ťţ",
+    "y": "ýÿ",
+    "u": "úůüūųùûű",
+    "i": "íīįìîïı",
+    "o": "ôóöòõœőø",
+    "a": "áäāàâãåæą",
+    "s": "šßśş",
+    "d": "ď",
+    "g": "ģğ",
+    "k": "ķ",
+    "l": "ľĺļł",
+    "z": "žżź",
+    "c": "čçć",
+    "n": "ňņñń"
+  }
+}

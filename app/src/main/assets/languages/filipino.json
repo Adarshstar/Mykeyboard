@@ -1,0 +1,10 @@
+{
+  "id": "filipino",
+  "displayName": "Filipino",
+  "letterRows": [
+    "qwertyuiop",
+    "asdfghjkl",
+    "zxcvbnm"
+  ],
+  "dictionaryAsset": "dictionaries/filipino_words.txt.gz"
+}

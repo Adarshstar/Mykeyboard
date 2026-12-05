@@ -1,0 +1,10 @@
+{
+  "id": "bulgarian",
+  "displayName": "Bulgarian",
+  "letterRows": [
+    "явертъуиопшщ",
+    "асдфгхйкл;'",
+    "зьцжбнмюч"
+  ],
+  "dictionaryAsset": "dictionaries/bulgarian_words.txt.gz"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "spanish",
+  "displayName": "Español",
+  "letterRows": [
+    "qwertyuiop",
+    "asdfghjklñ",
+    "zxcvbnm"
+  ],
+  "dictionaryAsset": "dictionaries/spanish_words.txt.gz",
+  "accents": {
+    "e": "éèëêęėē",
+    "u": "úüùûū",
+    "i": "íïìîįī",
+    "o": "óòöôõøœōº",
+    "a": "áàäâãåąæāª",
+    "c": "çćč",
+    "n": "ñń"
+  }
+}

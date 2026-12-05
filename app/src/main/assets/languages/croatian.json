@@ -1,0 +1,17 @@
+{
+  "id": "croatian",
+  "displayName": "Hrvatski",
+  "letterRows": [
+    "qwertzuiop",
+    "asdfghjkl",
+    "yxcvbnm"
+  ],
+  "dictionaryAsset": "dictionaries/croatian_words.txt.gz",
+  "accents": {
+    "z": "žźż",
+    "s": "šśß",
+    "d": "đ",
+    "c": "čćç",
+    "n": "ñń"
+  }
+}

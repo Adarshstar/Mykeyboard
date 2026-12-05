@@ -1,0 +1,10 @@
+{
+  "id": "indonesian",
+  "displayName": "Indonesian",
+  "letterRows": [
+    "qwertyuiop",
+    "asdfghjkl",
+    "zxcvbnm"
+  ],
+  "dictionaryAsset": "dictionaries/indonesian_words.txt.gz"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "vietnamese",
+  "displayName": "Vietnamese",
+  "letterRows": [
+    "qwertyuiop",
+    "asdfghjkl",
+    "zxcvbnm"
+  ],
+  "dictionaryAsset": "dictionaries/vietnamese_words.txt.gz",
+  "accents": {
+    "a": "áàảãạăắằẳẵặâấầẩẫậ",
+    "e": "éèẻẽẹêếềểễệ",
+    "i": "íìỉĩị",
+    "o": "óòỏõọôốồổỗộơớờởỡợ",
+    "u": "úùủũụưứừửữự",
+    "y": "ýỳỷỹỵ",
+    "d": "đ"
+  }
+}

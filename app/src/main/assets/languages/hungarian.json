@@ -1,0 +1,17 @@
+{
+  "id": "hungarian",
+  "displayName": "Magyar",
+  "letterRows": [
+    "qwertzuiop",
+    "asdfghjkl",
+    "yxcvbnm"
+  ],
+  "dictionaryAsset": "dictionaries/hungarian_words.txt.gz",
+  "accents": {
+    "e": "éèêëęėē",
+    "u": "úüűûùū",
+    "i": "íîïìįī",
+    "o": "óöőôòõœøō",
+    "a": "áàâäæãåā"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "portuguese",
+  "displayName": "Português",
+  "letterRows": [
+    "qwertyuiop",
+    "asdfghjkl",
+    "zxcvbnm"
+  ],
+  "dictionaryAsset": "dictionaries/portuguese_words.txt.gz",
+  "accents": {
+    "e": "éêèęėēë",
+    "u": "úüùûū",
+    "i": "íîìïįī",
+    "o": "óõôòöœøōº",
+    "a": "áãàâäåæª",
+    "c": "çčć"
+  }
+}

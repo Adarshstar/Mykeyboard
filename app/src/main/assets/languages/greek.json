@@ -1,0 +1,10 @@
+{
+  "id": "greek",
+  "displayName": "Greek",
+  "letterRows": [
+    "ςερτυθιοπ",
+    "ασδφγηξκλ",
+    "ζχψωβνμ"
+  ],
+  "dictionaryAsset": "dictionaries/greek_words.txt.gz"
+}

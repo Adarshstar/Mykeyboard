@@ -1,0 +1,127 @@
+<resources>
+    <string name="app_name">TASP Keyboard</string>
+
+    -- Settings screen --
+    <string name="settings_title">TASP Keyboard Setup</string>
+
+    <!-- Step 1 -->
+    <string name="step1_title">Enable the keyboard</string>
+    <string name="step1_summary">Turn on TASP in system input method settings, then switch to it from any text field.</string>
+    <string name="step1_button">Open keyboard settings</string>
+
+    <!-- Step 2 -->
+    <string name="step2_title">Allow background clipboard sync</string>
+    <string name="step2_summary_granted">Battery optimization exemption: granted.</string>
+    <string name="step2_summary_needed">Needed so the OS doesn\u2019t suspend sync in Doze mode.</string>
+    <string name="step2_button">Request exemption</string>
+
+    <!-- Step 3 -->
+    <string name="step3_title">Allow Bluetooth/Wi-Fi discovery</string>
+    <string name="step3_summary_granted">Transport permissions: granted.</string>
+    <string name="step3_summary_needed">Needed for BLE + local network discovery between your devices.</string>
+    <string name="step3_button">Grant permissions</string>
+
+    <!-- Step 4 -->
+    <string name="step4_title">Pair a device</string>
+    <string name="step4_no_devices">No devices paired yet.</string>
+    <string name="step4_button_pair">Pair a new device</string>
+    <string name="step4_button_manage">Manage devices</string>
+
+    <!-- Step 5 -->
+    <string name="step5_title">Start clipboard sync</string>
+    <string name="step5_button">Start sync service</string>
+
+    <!-- Sections -->
+    <string name="section_appearance">Appearance &amp; language</string>
+    <string name="section_haptics">Haptics &amp; sound</string>
+    <string name="section_text_expansion">Text expansion</string>
+    <string name="section_otp">OTP autofill</string>
+    <string name="section_cloud_relay">Cloud relay fallback</string>
+    <string name="section_continue_typing">Continue typing</string>
+    <string name="section_backup">Backup &amp; restore</string>
+
+    <!-- Appearance & language -->
+    <string name="theme_label">Theme — applies next time the keyboard opens</string>
+    <string name="language_label">Language — swaps layout AND dictionary</string>
+
+    <!-- Haptics & sound -->
+    <string name="haptics_label">Haptics</string>
+    <string name="sound_label">Sound</string>
+
+    <!-- Text expansion -->
+    <string name="text_expansion_summary">Type the shorthand, autocorrect turns it into the phrase</string>
+    <string name="expansion_shorthand_label">Shorthand</string>
+    <string name="expansion_expansion_label">Expands to</string>
+    <string name="expansion_add_button">Add</string>
+    <string name="expansion_remove_button">Remove</string>
+
+    <!-- OTP autofill -->
+    <string name="otp_summary">Lets the keyboard offer a one-tap insert of a verification code from a recently-received text message. Requires reading incoming SMS content — off by default, and separate from the permissions clipboard sync uses.</string>
+    <string name="otp_enabled">Enabled</string>
+    <string name="otp_button">Enable OTP autofill</string>
+
+    <!-- Cloud relay -->
+    <string name="cloud_relay_summary">Off by default. When your devices can\u2019t reach each other directly (different networks, out of Wi-Fi/BLE range), this relays end-to-end encrypted clipboard payloads through a server you specify. The relay only ever sees ciphertext — it can\u2019t read your clipboard content.</string>
+    <string name="cloud_relay_toggle">Enable cloud relay</string>
+    <string name="cloud_relay_url_label">Relay server URL</string>
+    <string name="cloud_relay_url_hint">https://your-relay.example.com</string>
+
+    <!-- Continue typing -->
+    <string name="continue_typing_summary">Off by default. When on, whatever you\u2019re currently typing in an empty field syncs to your paired devices (same encrypted channel as clipboard sync) — pick up the same draft on another device and tap the suggestion chip to continue it. Never sent from password fields.</string>
+    <string name="continue_typing_toggle">Enable continue typing</string>
+
+    <!-- Backup -->
+    <string name="backup_summary">Saves your theme, language, text-expansion shorthands, and learned words to a file you keep — restore it on a new device or after a reinstall.</string>
+    <string name="backup_export">Export backup</string>
+    <string name="backup_import">Restore backup</string>
+    <string name="backup_saved">Backup saved.</string>
+    <string name="backup_error_write">Couldn\u2019t write backup file.</string>
+    <string name="backup_error_read">Couldn\u2019t read that file.</string>
+    <string name="backup_restored">Restored. Restart the keyboard (switch away and back) to see it take effect.</string>
+    <string name="backup_invalid">That file isn\u2019t a TASP backup.</string>
+
+    <!-- Status / misc -->
+    <string name="status_offline">Offline</string>
+    <string name="status_not_trusted">Not trusted</string>
+    <string name="status_nearby">Nearby</string>
+    <string name="status_syncing">Syncing</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_error">Error</string>
+    <string name="no_devices_paired">No devices paired yet.</string>
+    <string name="note_battery_whitelist">Note: on some phones (Xiaomi/MIUI, Samsung, Huawei, OnePlus) you may also need to manually whitelist TASP in the phone\u2019s own battery-manager app — this is outside what any app can control.</string>
+
+    <!-- Pairing -->
+    <string name="pairing_activity_title">Pair a Device</string>
+    <string name="pairing_scan_qr">Scan QR code on other device</string>
+    <string name="pairing_show_qr">Show my QR code</string>
+
+    <!-- Device management -->
+    <string name="device_management_title">Paired Devices</string>
+
+    <!-- OTP suggestions -->
+    <string name="otp_suggestion_label">Autofill: %1$s</string>
+    <string name="draft_suggestion_label">Continue: \u201c%1$s\u201d</string>
+
+    <!-- Premium / themes / vault / remap / AI / gestures / layout -->
+    <string name="premium_upgrade_title">TASP Pro</string>
+    <string name="premium_subscribe">Subscribe</string>
+    <string name="premium_restore">Restore purchases</string>
+    <string name="themes_title">Themes</string>
+    <string name="themes_subtitle">Customise your keyboard look</string>
+    <string name="themes_import">Import theme</string>
+    <string name="themes_share">Share</string>
+    <string name="themes_apply">Apply</string>
+    <string name="themes_download">Download</string>
+    <string name="vault_title">Password vault</string>
+    <string name="vault_subtitle">Encrypted on this device</string>
+    <string name="vault_add">Add new password</string>
+    <string name="vault_generate">Generate</string>
+    <string name="remap_title">Key remapping</string>
+    <string name="remap_subtitle">Change what each key types</string>
+    <string name="remap_reset_all">Reset all remaps</string>
+    <string name="ai_settings_title">AI Settings</string>
+    <string name="gestures_title">Gestures</string>
+    <string name="layout_title">Keyboard Layout</string>
+    <string name="stats_title">Typing stats</string>
+    <string name="stats_subtitle">Your last 14 days</string>
+</resources>

@@ -1,0 +1,19 @@
+{
+  "id": "dutch",
+  "displayName": "Nederlands",
+  "letterRows": [
+    "qwertyuiop",
+    "asdfghjkl",
+    "zxcvbnm"
+  ],
+  "dictionaryAsset": "dictionaries/dutch_words.txt.gz",
+  "accents": {
+    "e": "éëêèęėē",
+    "y": "ĳ",
+    "u": "úüûùū",
+    "i": "íïìîįīĳ",
+    "o": "óöôòõœøō",
+    "a": "áäâàæãåā",
+    "n": "ñń"
+  }
+}

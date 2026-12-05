@@ -1,0 +1,20 @@
+{
+  "id": "english",
+  "displayName": "English",
+  "letterRows": [
+    "qwertyuiop",
+    "asdfghjkl",
+    "zxcvbnm"
+  ],
+  "dictionaryAsset": "dictionaries/english_words.txt.gz",
+  "accents": {
+    "e": "èéêëē",
+    "u": "ûüùúū",
+    "i": "îïíīì",
+    "o": "ôöòóœøōõ",
+    "a": "àáâäæãåā",
+    "s": "ß",
+    "c": "ç",
+    "n": "ñ"
+  }
+}

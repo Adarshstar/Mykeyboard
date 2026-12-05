@@ -1,0 +1,15 @@
+{
+  "id": "punjabi",
+  "displayName": "ਪੰਜਾਬੀ",
+  "letterRows": [
+    "ੌੈਾੀੂਬਹਗਦਜ",
+    "ੋੇ੍ਿੁਪਰਕਤ",
+    "ੰਮਨਵਲਸ"
+  ],
+  "shiftedLetterRows": [
+    "ਔਐਆਈਊਭਙਘਧਝ",
+    "ਓਏਅਇਉਫੜਖਥ",
+    "ਂਣਨੲਲ਼ਸ਼"
+  ],
+  "dictionaryAsset": "dictionaries/punjabi_words.txt.gz"
+}

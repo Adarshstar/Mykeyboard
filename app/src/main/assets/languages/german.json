@@ -1,0 +1,18 @@
+{
+  "id": "german",
+  "displayName": "Deutsch",
+  "letterRows": [
+    "qwertzuiop",
+    "asdfghjkl",
+    "yxcvbnm"
+  ],
+  "dictionaryAsset": "dictionaries/german_words.txt.gz",
+  "accents": {
+    "e": "éèêëė",
+    "u": "üûùúū",
+    "o": "öôòóõœøō",
+    "a": "äâàáæãåā",
+    "s": "ßśš",
+    "n": "ñń"
+  }
+}

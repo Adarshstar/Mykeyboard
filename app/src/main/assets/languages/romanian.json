@@ -1,0 +1,16 @@
+{
+  "id": "romanian",
+  "displayName": "Română",
+  "letterRows": [
+    "qwertyuiop",
+    "asdfghjkl",
+    "zxcvbnm"
+  ],
+  "dictionaryAsset": "dictionaries/romanian_words.txt.gz",
+  "accents": {
+    "t": "ț",
+    "i": "îïìíįī",
+    "a": "âãăàáäæåā",
+    "s": "șßśš"
+  }
+}

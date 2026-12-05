@@ -1,0 +1,10 @@
+{
+  "id": "serbian",
+  "displayName": "Serbian",
+  "letterRows": [
+    "qwertzuiopš",
+    "asdfghjklčć",
+    "yxcvbnmđž"
+  ],
+  "dictionaryAsset": "dictionaries/serbian_words.txt.gz"
+}

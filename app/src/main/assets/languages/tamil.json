@@ -1,0 +1,15 @@
+{
+  "id": "tamil",
+  "displayName": "தமிழ்",
+  "letterRows": [
+    "ௌைாீூபஹகதஜ",
+    "ோே்ிுபரகத",
+    "ெௐமநவலஸ"
+  ],
+  "shiftedLetterRows": [
+    "ஔஐஆஈஊபஙகதச",
+    "ஓஏஅஇஉபறகத",
+    "எௐணனழளஶ"
+  ],
+  "dictionaryAsset": "dictionaries/tamil_words.txt.gz"
+}

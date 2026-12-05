@@ -1,0 +1,15 @@
+{
+  "id": "gujarati",
+  "displayName": "ગુજરાતી",
+  "letterRows": [
+    "ૌૈાીૂબહગદજ",
+    "ોે્િુપરકત",
+    "ંમનવલસ"
+  ],
+  "shiftedLetterRows": [
+    "ઔઐઆઈઊભઙઘધઝ",
+    "ઓએઅઇઉફરખથ",
+    "ઁણનવળશ"
+  ],
+  "dictionaryAsset": "dictionaries/gujarati_words.txt.gz"
+}

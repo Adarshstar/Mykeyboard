@@ -1,0 +1,24 @@
+{
+  "id": "danish",
+  "displayName": "Dansk",
+  "letterRows": [
+    "qwertyuiopå",
+    "asdfghjklæø",
+    "zxcvbnm"
+  ],
+  "dictionaryAsset": "dictionaries/danish_words.txt.gz",
+  "accents": {
+    "e": "éë",
+    "y": "ýÿ",
+    "u": "úüûùū",
+    "i": "íï",
+    "o": "óôòõœō",
+    "a": "áäàâãā",
+    "s": "ßśš",
+    "d": "ð",
+    "l": "ł",
+    "æ": "ä",
+    "ø": "ö",
+    "n": "ñń"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "marathi",
+  "displayName": "मराठी",
+  "letterRows": [
+    "ौैाीूबहगदज",
+    "ोे्िुपरकत",
+    "ॆंमनवलस"
+  ],
+  "shiftedLetterRows": [
+    "औऐआईऊभङघधझ",
+    "ओएअइउफऱखथ",
+    "ऎँणऩऴळश"
+  ],
+  "dictionaryAsset": "dictionaries/marathi_words.txt.gz"
+}

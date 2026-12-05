@@ -1,0 +1,19 @@
+{
+  "id": "catalan",
+  "displayName": "Catalan",
+  "letterRows": [
+    "qwertyuiop",
+    "asdfghjkl",
+    "zxcvbnm"
+  ],
+  "dictionaryAsset": "dictionaries/catalan_words.txt.gz",
+  "accents": {
+    "a": "àá",
+    "e": "èé",
+    "i": "íï",
+    "o": "òó",
+    "u": "úü",
+    "c": "ç",
+    "n": "ñ"
+  }
+}

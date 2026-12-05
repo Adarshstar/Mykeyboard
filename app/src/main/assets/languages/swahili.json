@@ -1,0 +1,10 @@
+{
+  "id": "swahili",
+  "displayName": "Swahili",
+  "letterRows": [
+    "qwertyuiop",
+    "asdfghjkl",
+    "zxcvbnm"
+  ],
+  "dictionaryAsset": "dictionaries/swahili_words.txt.gz"
+}

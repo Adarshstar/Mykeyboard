@@ -1,0 +1,28 @@
+{
+  "id": "swedish",
+  "displayName": "Svenska",
+  "letterRows": [
+    "qwertyuiopå",
+    "asdfghjklöä",
+    "zxcvbnm"
+  ],
+  "dictionaryAsset": "dictionaries/swedish_words.txt.gz",
+  "accents": {
+    "e": "éèêëę",
+    "r": "ř",
+    "t": "ťþ",
+    "y": "ýÿü",
+    "u": "üúùûū",
+    "i": "íìîï",
+    "o": "óòôõō",
+    "a": "áàâąã",
+    "s": "śšşß",
+    "d": "ðď",
+    "l": "ł",
+    "ö": "øœ",
+    "ä": "æ",
+    "z": "źžż",
+    "c": "çćč",
+    "n": "ńñň"
+  }
+}

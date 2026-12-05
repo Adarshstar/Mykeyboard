@@ -1,0 +1,19 @@
+{
+  "id": "finnish",
+  "displayName": "Suomi",
+  "letterRows": [
+    "qwertyuiopå",
+    "asdfghjklöä",
+    "zxcvbnm"
+  ],
+  "dictionaryAsset": "dictionaries/finnish_words.txt.gz",
+  "accents": {
+    "u": "ü",
+    "o": "øôòóõœō",
+    "a": "æàáâãā",
+    "s": "šßś",
+    "ö": "ø",
+    "ä": "æ",
+    "z": "žźż"
+  }
+}

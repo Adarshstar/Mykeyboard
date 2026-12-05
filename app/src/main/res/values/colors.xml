@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ground">#0B0B12</color>
+    <color name="ground_elevated">#14141F</color>
+    <color name="ground_elevated_2">#1A1A2A</color>
+    <color name="ink">#F2F0FF</color>
+    <color name="ink_secondary">#A8A3C4</color>
+    <color name="ink_tertiary">#6E6A8A</color>
+    <color name="accent">#8B5CF6</color>
+    <color name="accent_pressed">#6D28D9</color>
+    <color name="accent_light">#A78BFA</color>
+    <color name="success">#34D399</color>
+    <color name="warning">#FBBF24</color>
+    <color name="error">#F87171</color>
+    <color name="info">#8B5CF6</color>
+    <color name="divider">#33FFFFFF</color>
+    <color name="ic_launcher_background">#EEF2FF</color>
+</resources>

@@ -1,0 +1,17 @@
+{
+  "id": "italian",
+  "displayName": "Italiano",
+  "letterRows": [
+    "qwertyuiop",
+    "asdfghjkl",
+    "zxcvbnm"
+  ],
+  "dictionaryAsset": "dictionaries/italian_words.txt.gz",
+  "accents": {
+    "e": "èéêëęėē",
+    "u": "ùúûüū",
+    "i": "ìíîïįī",
+    "o": "òóôöõœøōº",
+    "a": "àáâäæãåāª"
+  }
+}

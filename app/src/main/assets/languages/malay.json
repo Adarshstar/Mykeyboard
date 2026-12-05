@@ -1,0 +1,10 @@
+{
+  "id": "malay",
+  "displayName": "Malay",
+  "letterRows": [
+    "qwertyuiop",
+    "asdfghjkl",
+    "zxcvbnm"
+  ],
+  "dictionaryAsset": "dictionaries/malay_words.txt.gz"
+}
